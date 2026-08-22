@@ -21,7 +21,7 @@ Despliegue e implementación de una infraestructura SIEM utilizando Wazuh (Manag
 ### 1. Despliegue de la Infraestructura Central Wazuh
 Se levantó la pila completa de Wazuh en el servidor Linux mediante el instalador automatizado, verificando la conexión exitosa hacia la interfaz web HTTPS y el correcto funcionamiento del Indexer y Dashboard.
 
-![Wazuh Dashboard](01-wazuh-dashboard.jpg)
+![Wazuh Dashboard](img/01-wazuh-dashboard.jpg)
 
 ### 2. Instalación y Registro del Agente
 Se configuró y registró un agente de Wazuh en el endpoint objetivo vinculando la dirección IP del servidor central. Se validó el servicio en estado activo (`systemctl status wazuh-agent`).
@@ -32,9 +32,9 @@ Desde la máquina atacante, se lanzaron múltiples intentos fallidos de inicio d
 ### 4. Detección y Análisis de Eventos en Tiempo Real
 Wazuh ingirió los logs de la víctima (`/var/log/auth.log`), procesó la regla de correlación de seguridad en tiempo real y disparó alertas de severidad media/alta en el panel de eventos de seguridad.
 
-![Alertas de Seguridad](02-alertas-fuerza-bruta.jpg)
+![Alertas de Seguridad](img/02-alertas-fuerza-bruta.jpg)
 
-![Detalle del Log JSON](03-detalle-evento-json.jpg)
+![Detalle del Log JSON](img/03-detalle-evento-json.jpg)
 
 ---
 
